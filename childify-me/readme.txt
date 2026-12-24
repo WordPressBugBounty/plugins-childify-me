@@ -2,10 +2,10 @@
 Contributors: d4z_c0nf
 Author URI: https://github.com/eri-trabiccolo/
 Plugin URI: https://github.com/eri-trabiccolo/childify-me
-Tags: child theme, child-themes, childtheme, childthemes, custom theme, custom themeing, parent theme, child theme creator, child theme generator, child, theme, themes
+Tags: child theme, child themes, customizer, custom theme, theme
 Requires at least: 3.4
-Tested up to: 6.7
-Stable tag: 1.3.0
+Tested up to: 7.2
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -99,6 +99,10 @@ Please read [this](https://wordpress.org/support/topic/needs-update-12/) topic
 4. Childify Me in multisite environment creating a child-theme of Twenty Twelve's from Live Preview
 
 == Changelog ==
+
+= 1.3.1: December 24, 2026 =
+* Tested against WordPress 7.2
+* Limit plugin tags to five for the WordPress.org directory
 
 = 1.3.0: November 28, 2024 =
 * Tested against WordPress 6.7.1

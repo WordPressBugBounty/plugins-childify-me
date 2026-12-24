@@ -8,7 +8,7 @@
  * @author Rocco Aliberti
  *
  * @since 1.0.0
- * @version 1.2.3
+ * @version 1.3.1
  */
 
 // Exit if accessed directly.
@@ -32,7 +32,7 @@ if ( ! class_exists( 'Childify_Me' ) ) :
 		 * @static
 		 * @var string
 		 */
-		private static $plug_version = '1.3.9';
+		private static $plug_version = '1.3.1';
 
 		/**
 		 * Themes which do not need the style.css importing.
